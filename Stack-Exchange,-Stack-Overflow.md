@@ -1,3 +1,5 @@
+![stackoverflow](https://github.com/TheProdigyLeague/srvSoft_DevOps/assets/30985576/e01e84d0-957a-4a1f-979e-c702429ad813)
+
 # Assets 🤑 
 
 Naspers has two principal business units; Prosus & Naspers South Africa.
