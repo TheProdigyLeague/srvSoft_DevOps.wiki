@@ -60,8 +60,6 @@ The year that M-Net proved to be successful. With sister companies MultiChoice a
 
 The early to mid 2010's meant that this "new digital age" could focus on Kalahari.com and it's market leader Takalot.com. Which accrued them more than 46% of it's stake merging companies and creating 🇿🇦 Online Retail (Official). Now, owning 96% of Takealot.com by 2018. 
 
-![food-retail-tech](https://tse1.explicit.bing.net/th?id=OIP.o9AZhIQmtZTqlo9IV91yDgHaH_&pid=Api)
-
 By December of 2016, Naspers had entered into another business agreement to privately sell it's telecommunications branch to M-Web & Co. Internet Solutions. (Japanese Telecommunications to conglomerate with Nippon, Telegraph & Telephones). The approval is still an ongoing investigation. (Cyber-Trust). ⏩ May 9, 2017, an announcement was made that 🇿🇦 authorities approved the sale of M-Web along with it's commencement ceremony on May 31 2018 as effective date of approval 📆. 
 
 ![japtechnaspers](https://tse1.mm.bing.net/th?id=OIP.s2QfKKGIAJSmMsbNoP0HxwHaE9&pid=Api)
